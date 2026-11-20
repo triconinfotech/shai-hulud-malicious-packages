@@ -4612,7 +4612,13 @@
     "versions": []
   },
   "@workleap-widgets/client": {
-    "versions": []
+    "versions": [
+      "77.7.7",
+      "88.8.8",
+      "99.9.9",
+      "100.0.0",
+      "100.1.1"
+    ]
   },
   "@worrisome/reutil": {
     "versions": [
@@ -12140,10 +12146,5 @@
   },
   "bignumber.js-new": {
     "versions": []
-  },
-  "bignumberx": {
-    "versions": [
-      "1.0.0"
-    ]
   }
 }
