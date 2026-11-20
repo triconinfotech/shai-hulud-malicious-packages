@@ -1,4 +1,16 @@
 {
+  "bignum-ts": {
+    "versions": []
+  },
+  "bignum-ts-v2": {
+    "versions": []
+  },
+  "bignumber-tool.js": {
+    "versions": []
+  },
+  "bignumber.js-new": {
+    "versions": []
+  },
   "bignumberx": {
     "versions": [
       "1.0.0"
@@ -11949,20 +11961,6 @@
   "elf-stats-tinsel-candy-605": {
     "versions": [
       "1.0.0"
-    ]
-  },
-  "elf-stats-tinsel-cookiejar-315": {
-    "versions": [
-      "1.0.0"
-    ]
-  },
-  "elf-stats-tinsel-drum-369": {
-    "versions": [
-      "1.0.0",
-      "1.0.1",
-      "1.0.2",
-      "1.0.3",
-      "1.0.4"
     ]
   }
 }

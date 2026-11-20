@@ -5499,6 +5499,11 @@
       "10.10.9"
     ]
   },
+  "@fedfub/utils": {
+    "versions": [
+      "1.0.1"
+    ]
+  },
   "@fishingbooker/browser-sync-plugin": {
     "versions": [
       "1.0.5"
@@ -12413,17 +12418,6 @@
       "38.1.5",
       "38.1.6",
       "38.1.7"
-    ]
-  },
-  "@servicetitan/eslint-plugin-decorators-declare": {
-    "versions": [
-      "12.8.15",
-      "12.8.16",
-      "12.8.17",
-      "12.8.18",
-      "12.8.19",
-      "12.8.20",
-      "12.8.21"
     ]
   }
 }

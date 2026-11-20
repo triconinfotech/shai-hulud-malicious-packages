@@ -5499,6 +5499,11 @@
       "10.10.9"
     ]
   },
+  "@fedfub/utils": {
+    "versions": [
+      "1.0.1"
+    ]
+  },
   "@fishingbooker/browser-sync-plugin": {
     "versions": [
       "1.0.5"

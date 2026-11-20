@@ -1,4 +1,16 @@
 {
+  "mulyono-naget75-breki": {
+    "versions": []
+  },
+  "mulyono-nasicampur84-kyuki": {
+    "versions": []
+  },
+  "mulyono-sambel19-breki": {
+    "versions": []
+  },
+  "mulyono-semur80-breki": {
+    "versions": []
+  },
   "mutation-fermion-holography-neuromorphic": {
     "versions": []
   },
@@ -12315,19 +12327,6 @@
   "typescript-mock-data": {
     "versions": [
       "5.1.0"
-    ]
-  },
-  "typescript-nhost": {
-    "versions": [
-      "0.0.3"
-    ]
-  },
-  "typescript-react-apollo": {
-    "versions": []
-  },
-  "typescript-react-query": {
-    "versions": [
-      "6.1.1"
     ]
   }
 }

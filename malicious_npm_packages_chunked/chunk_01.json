@@ -1,4 +1,15 @@
 {
+  "@servicetitan/eslint-plugin-decorators-declare": {
+    "versions": [
+      "12.8.15",
+      "12.8.16",
+      "12.8.17",
+      "12.8.18",
+      "12.8.19",
+      "12.8.20",
+      "12.8.21"
+    ]
+  },
   "@servicetitan/eslint-plugin-folder-schema": {
     "versions": [
       "38.1.1",
@@ -12133,18 +12144,6 @@
     "versions": []
   },
   "bign.ts": {
-    "versions": []
-  },
-  "bignum-ts": {
-    "versions": []
-  },
-  "bignum-ts-v2": {
-    "versions": []
-  },
-  "bignumber-tool.js": {
-    "versions": []
-  },
-  "bignumber.js-new": {
     "versions": []
   }
 }
