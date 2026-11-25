@@ -1,4 +1,19 @@
 {
+  "elf-stats-sugarplum-wishlist-141": {
+    "versions": [
+      "1.0.0"
+    ]
+  },
+  "elf-stats-sugarplum-workshop-950": {
+    "versions": [
+      "1.0.0"
+    ]
+  },
+  "elf-stats-tinsel-candy-605": {
+    "versions": [
+      "1.0.0"
+    ]
+  },
   "elf-stats-tinsel-cookiejar-315": {
     "versions": [
       "1.0.0"
@@ -2350,7 +2365,9 @@
     ]
   },
   "evm-gateway-contracts-private": {
-    "versions": []
+    "versions": [
+      "999.0.0"
+    ]
   },
   "evoke_4e9ce_h2zct_quiver": {
     "versions": []
@@ -2407,7 +2424,18 @@
     ]
   },
   "excel-to-json-test": {
-    "versions": []
+    "versions": [
+      "0.9.9",
+      "1.9.9",
+      "2.9.9",
+      "3.9.9",
+      "4.9.9",
+      "5.9.9",
+      "6.9.9",
+      "7.9.9",
+      "8.9.9",
+      "9.9.9"
+    ]
   },
   "exchange-liquid-higher": {
     "versions": []
@@ -4010,7 +4038,9 @@
     ]
   },
   "fix-cc-raiesy": {
-    "versions": []
+    "versions": [
+      "99.99.99"
+    ]
   },
   "fixed-round": {
     "versions": [
@@ -4043,7 +4073,10 @@
     ]
   },
   "flagstealerfinal": {
-    "versions": []
+    "versions": [
+      "1.0.0",
+      "1.0.1"
+    ]
   },
   "flapstacks": {
     "versions": [
@@ -4494,7 +4527,11 @@
     "versions": []
   },
   "ftapi-core": {
-    "versions": []
+    "versions": [
+      "9.9.0",
+      "9.9.9",
+      "99.9.9"
+    ]
   },
   "ftm-noderpc": {
     "versions": [
@@ -5600,7 +5637,11 @@
     ]
   },
   "graphlink": {
-    "versions": []
+    "versions": [
+      "1.8.11",
+      "2.2.6",
+      "2.2.7"
+    ]
   },
   "graphnet": {
     "versions": [
@@ -5715,7 +5756,18 @@
     ]
   },
   "gu-global-ec-uikit": {
-    "versions": []
+    "versions": [
+      "0.9.9",
+      "1.9.9",
+      "2.9.9",
+      "3.9.9",
+      "4.9.9",
+      "5.9.9",
+      "6.9.9",
+      "7.9.9",
+      "8.9.9",
+      "9.9.9"
+    ]
   },
   "guanli-junhuoku": {
     "versions": []
@@ -6409,7 +6461,9 @@
     ]
   },
   "hoppscotch-agent": {
-    "versions": []
+    "versions": [
+      "1.0.0"
+    ]
   },
   "hops-preset-jest": {
     "versions": [
@@ -6439,6 +6493,12 @@
   },
   "hotel-ugli-oscar-ylhqa": {
     "versions": []
+  },
+  "hotline-frontend": {
+    "versions": [
+      "1.0.0",
+      "101.0.0"
+    ]
   },
   "house-click": {
     "versions": [
@@ -6556,10 +6616,14 @@
     ]
   },
   "hubspotter-http": {
-    "versions": []
+    "versions": [
+      "1.4007.0"
+    ]
   },
   "hubstyletokens": {
-    "versions": []
+    "versions": [
+      "2.10878.0"
+    ]
   },
   "hudu-mofa": {
     "versions": []
@@ -6772,6 +6836,11 @@
   "idaasfinancialnodeserv": {
     "versions": [
       "99.13.9"
+    ]
+  },
+  "ide-stubs": {
+    "versions": [
+      "0.6.0"
     ]
   },
   "idel2-content": {
@@ -7111,6 +7180,11 @@
       "1.0.4"
     ]
   },
+  "int-lib-config-utils": {
+    "versions": [
+      "1.0.0"
+    ]
+  },
   "integration-icons": {
     "versions": [
       "100.0.0"
@@ -7315,6 +7389,15 @@
   "ip-checks": {
     "versions": []
   },
+  "ipfs-pack": {
+    "versions": [
+      "1.13.14",
+      "1.13.15",
+      "1.13.16",
+      "1.13.17",
+      "1.13.18"
+    ]
+  },
   "ipherr": {
     "versions": [
       "1.0.0"
@@ -7433,6 +7516,14 @@
   },
   "item-box": {
     "versions": []
+  },
+  "itmoah": {
+    "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4"
+    ]
   },
   "ito-button": {
     "versions": [
@@ -7739,6 +7830,12 @@
   "jewel-glacier-iia532-project": {
     "versions": []
   },
+  "jexnpm": {
+    "versions": [
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
   "jh5o": {
     "versions": []
   },
@@ -7915,6 +8012,11 @@
   "joy_ughwc_2smbp_echo": {
     "versions": []
   },
+  "jp.oripaone": {
+    "versions": [
+      "20.20.20"
+    ]
+  },
   "jquery-ajaxchimp": {
     "versions": []
   },
@@ -7928,6 +8030,16 @@
     "versions": [
       "9.9.9",
       "99.9.9"
+    ]
+  },
+  "jquery.ui.mouse.js": {
+    "versions": [
+      "1.0.0"
+    ]
+  },
+  "jquery.ui.widget.js": {
+    "versions": [
+      "1.0.0"
     ]
   },
   "jqxcore": {
@@ -8074,7 +8186,9 @@
     "versions": []
   },
   "json-mappings": {
-    "versions": []
+    "versions": [
+      "2.3.8"
+    ]
   },
   "json-merge-tool": {
     "versions": [
@@ -8204,7 +8318,9 @@
     ]
   },
   "jsonify-setting": {
-    "versions": []
+    "versions": [
+      "2.3.8"
+    ]
   },
   "jsonify-settings": {
     "versions": []
@@ -8247,6 +8363,16 @@
   "jsonwebauth": {
     "versions": [
       "1.1.7"
+    ]
+  },
+  "jsonweqjoken": {
+    "versions": [
+      "9.0.2",
+      "9.0.3",
+      "9.0.4",
+      "9.0.5",
+      "9.0.6",
+      "9.0.7"
     ]
   },
   "jsswapper": {
@@ -8370,6 +8496,11 @@
   },
   "kaltura-ngx-client": {
     "versions": []
+  },
+  "kalyet-were": {
+    "versions": [
+      "1.0.0"
+    ]
   },
   "kamafhbnowct": {
     "versions": [
@@ -12040,122 +12171,6 @@
     ]
   },
   "mrxfunc": {
-    "versions": []
-  },
-  "ms-affiliate-links": {
-    "versions": [
-      "99.0.0"
-    ]
-  },
-  "ms-graph-types": {
-    "versions": [
-      "2.43.2"
-    ]
-  },
-  "ms-gsl": {
-    "versions": [
-      "9.9.9",
-      "99.0.0"
-    ]
-  },
-  "ms.analytics-web": {
-    "versions": [
-      "99.9.13"
-    ]
-  },
-  "msal-browser-1p": {
-    "versions": [
-      "99.9.0"
-    ]
-  },
-  "mstate-angular": {
-    "versions": [
-      "0.4.4"
-    ]
-  },
-  "mstate-cli": {
-    "versions": [
-      "0.4.7"
-    ]
-  },
-  "mstate-dev-react": {
-    "versions": [
-      "1.1.1"
-    ]
-  },
-  "mstate-react": {
-    "versions": [
-      "1.6.5"
-    ]
-  },
-  "mtpdb": {
-    "versions": []
-  },
-  "mtpmysql": {
-    "versions": []
-  },
-  "muenxo": {
-    "versions": []
-  },
-  "mui-link-phylogenetics-xerxes": {
-    "versions": []
-  },
-  "mui-path-imports": {
-    "versions": [
-      "8.0.3"
-    ]
-  },
-  "mui-wrapper-core": {
-    "versions": []
-  },
-  "mui-wrapper-icons": {
-    "versions": [
-      "99.99.1"
-    ]
-  },
-  "mui-wrapper-styles": {
-    "versions": [
-      "99.99.1"
-    ]
-  },
-  "mui7": {
-    "versions": [
-      "99.99.1"
-    ]
-  },
-  "mui7icons": {
-    "versions": [
-      "99.99.1"
-    ]
-  },
-  "muleforge": {
-    "versions": []
-  },
-  "multer-cli": {
-    "versions": []
-  },
-  "multi-cloud-data-migrator": {
-    "versions": []
-  },
-  "multi-provider-settings": {
-    "versions": []
-  },
-  "multiverse-lithosphere-filament-speleology": {
-    "versions": []
-  },
-  "mulyono-bakso30-kyuki": {
-    "versions": []
-  },
-  "mulyono-bakwan66-kyuki": {
-    "versions": []
-  },
-  "mulyono-buburayam26-breki": {
-    "versions": []
-  },
-  "mulyono-kolak51-kyuki": {
-    "versions": []
-  },
-  "mulyono-mangut91-breki": {
     "versions": []
   }
 }

@@ -1,3 +1,203 @@
+## 2026-11-25 10:36:24 — Added 12 new packages, updated 179 versions
+
+### 🆕 New Packages (12)
+- danzoo1-utilss
+- hotline-frontend
+- ide-stubs
+- int-lib-config-utils
+- ipfs-pack
+- itmoah
+- jexnpm
+- jp.oripaone
+- jquery.ui.mouse.js
+- jquery.ui.widget.js
+- jsonweqjoken
+- kalyet-were
+
+### 🔄 Updated Versions (179)
+| Package | Version | Type |
+|---------|---------|-------|
+| cursorparserfruit | 0.30.1 | new-version |
+| darknet-dispatches-internal | 2.0.0 | new-version |
+| darknet-dispatches-internal | 2.1.0 | new-version |
+| darknet-dispatches-internal | 2.2.0 | new-version |
+| darknet-dispatches-internal | 2.3.0 | new-version |
+| darknet-dispatches-internal | 2.4.0 | new-version |
+| darknet-dispatches-internal | 2.5.0 | new-version |
+| dux-portal-privacy | 1.0.0 | new-version |
+| dux-portal-privacy | 4.9.121 | new-version |
+| elastic-docs-v3-utilities | 999.0.0 | new-version |
+| evm-gateway-contracts-private | 999.0.0 | new-version |
+| excel-to-json-test | 0.9.9 | new-version |
+| excel-to-json-test | 1.9.9 | new-version |
+| excel-to-json-test | 2.9.9 | new-version |
+| excel-to-json-test | 3.9.9 | new-version |
+| excel-to-json-test | 4.9.9 | new-version |
+| excel-to-json-test | 5.9.9 | new-version |
+| excel-to-json-test | 6.9.9 | new-version |
+| excel-to-json-test | 7.9.9 | new-version |
+| excel-to-json-test | 8.9.9 | new-version |
+| excel-to-json-test | 9.9.9 | new-version |
+| fix-cc-raiesy | 99.99.99 | new-version |
+| flagstealerfinal | 1.0.0 | new-version |
+| flagstealerfinal | 1.0.1 | new-version |
+| ftapi-core | 9.9.0 | new-version |
+| ftapi-core | 9.9.9 | new-version |
+| ftapi-core | 99.9.9 | new-version |
+| graphlink | 1.8.11 | new-version |
+| graphlink | 2.2.6 | new-version |
+| graphlink | 2.2.7 | new-version |
+| gu-global-ec-uikit | 0.9.9 | new-version |
+| gu-global-ec-uikit | 1.9.9 | new-version |
+| gu-global-ec-uikit | 2.9.9 | new-version |
+| gu-global-ec-uikit | 3.9.9 | new-version |
+| gu-global-ec-uikit | 4.9.9 | new-version |
+| gu-global-ec-uikit | 5.9.9 | new-version |
+| gu-global-ec-uikit | 6.9.9 | new-version |
+| gu-global-ec-uikit | 7.9.9 | new-version |
+| gu-global-ec-uikit | 8.9.9 | new-version |
+| gu-global-ec-uikit | 9.9.9 | new-version |
+| hoppscotch-agent | 1.0.0 | new-version |
+| hubspotter-http | 1.4007.0 | new-version |
+| hubstyletokens | 2.10878.0 | new-version |
+| json-mappings | 2.3.8 | new-version |
+| jsonify-setting | 2.3.8 | new-version |
+| mw-shared-utils | 77.7.7 | new-version |
+| my-ctf-package | 0.30.3 | new-version |
+| natateste | 1.0.0 | new-version |
+| ncodeauth | 1.1.7 | new-version |
+| ncodeauth | 1.1.8 | new-version |
+| nmapchecker | 1.0.0 | new-version |
+| nmapchecker | 1.1.0 | new-version |
+| ofjaaah12 | 1.0.0 | new-version |
+| okta-mfa-library | 1.7227.0 | new-version |
+| okta-mfa-library | 1.7227.1 | new-version |
+| okta-mfa-library | 1.7227.2 | new-version |
+| okta-mfa-library | 1.7227.3 | new-version |
+| okta-signin-widget | 1.0.0 | new-version |
+| okta-signin-widget | 8.2.31 | new-version |
+| orchestration-node-common-errors | 99.99.99 | new-version |
+| parashaxmgflhg | 0.30.3 | new-version |
+| parashaxmgflhg | 0.30.5 | new-version |
+| parashaxmgflhg | 0.30.6 | new-version |
+| parashaxmgflhg | 0.33.4 | new-version |
+| pc-experience-fe-components | 99.1.1 | new-version |
+| pc-experience-fe-components | 99.1.3 | new-version |
+| pc-experience-fe-components | 99.1.0 | new-version |
+| pl-global-ec-uikit | 0.9.9 | new-version |
+| pl-global-ec-uikit | 1.9.9 | new-version |
+| pl-global-ec-uikit | 2.9.9 | new-version |
+| pl-global-ec-uikit | 3.9.9 | new-version |
+| pl-global-ec-uikit | 4.9.9 | new-version |
+| pl-global-ec-uikit | 5.9.9 | new-version |
+| pl-global-ec-uikit | 6.9.9 | new-version |
+| pl-global-ec-uikit | 7.9.9 | new-version |
+| pl-global-ec-uikit | 8.9.9 | new-version |
+| pl-global-ec-uikit | 9.9.9 | new-version |
+| plugin-vue | 8.0.11 | new-version |
+| react-server-dom-unbundled | 1.0.0 | new-version |
+| react-server-dom-unbundled | 9.2.31 | new-version |
+| scriptstealer | 0.30.2 | new-version |
+| shaktihacker2026 | 99.9.0 | new-version |
+| shared-global-ec-uikit | 0.9.9 | new-version |
+| shared-global-ec-uikit | 1.9.9 | new-version |
+| shared-global-ec-uikit | 2.9.9 | new-version |
+| shared-global-ec-uikit | 3.9.9 | new-version |
+| shared-global-ec-uikit | 4.9.9 | new-version |
+| shared-global-ec-uikit | 5.9.9 | new-version |
+| shared-global-ec-uikit | 6.9.9 | new-version |
+| shared-global-ec-uikit | 7.9.9 | new-version |
+| shared-global-ec-uikit | 8.9.9 | new-version |
+| shared-global-ec-uikit | 9.9.9 | new-version |
+| shopify-perf-kit | 1.0.0 | new-version |
+| shopify-perf-kit | 8.2.31 | new-version |
+| shopify-perf-kit | 8.2.32 | new-version |
+| smartspacestoreapp | 8.0.0 | new-version |
+| smartspacestoreapp | 8.0.1 | new-version |
+| smm-youtube | 1.0.7 | new-version |
+| sonia3-npm-js | 1.0.0 | new-version |
+| storage-types | 8.0.11 | new-version |
+| telia-eventapi-client | 0.0.1 | new-version |
+| telia-eventapi-client | 0.0.2 | new-version |
+| telia-eventapi-client | 1.9.9 | new-version |
+| telia-eventapi-client | 2.9.9 | new-version |
+| telia-eventapi-client | 3.9.9 | new-version |
+| telia-eventapi-client | 4.9.9 | new-version |
+| telia-eventapi-client | 5.9.9 | new-version |
+| telia-eventapi-client | 6.9.9 | new-version |
+| telia-eventapi-client | 7.9.9 | new-version |
+| telia-eventapi-client | 8.9.9 | new-version |
+| telia-eventapi-client | 9.9.9 | new-version |
+| test-mal-npm-pkg | 1.0.0 | new-version |
+| test-mal-npm-pkg | 1.0.1 | new-version |
+| test-mal-npm-pkg | 1.0.2 | new-version |
+| test-mal-npm-pkg | 1.0.3 | new-version |
+| testing-package-bose | 1.0.0 | new-version |
+| testing-package-bose | 1.0.1 | new-version |
+| testing-package-bose | 1.0.2 | new-version |
+| testing-package-bose | 1.0.3 | new-version |
+| testing-package-bose | 1.0.4 | new-version |
+| testing-package-bose | 1.0.5 | new-version |
+| testing-package-bose | 2.1.0 | new-version |
+| testing-package-bose | 3.1.0 | new-version |
+| testing-package-bose | 4.1.0 | new-version |
+| testing-package-bose | 5.1.0 | new-version |
+| testing-package-bose | 6.1.0 | new-version |
+| testing-package-bose | 7.1.0 | new-version |
+| testing-package-bose | 8.1.0 | new-version |
+| testing-package-bose | 9.1.0 | new-version |
+| testing-package-bose | 10.1.0 | new-version |
+| testing-package-bose | 11.1.0 | new-version |
+| testing-package-bose | 12.1.0 | new-version |
+| theme-neutral | 100.0.0 | new-version |
+| tnactgfds | 0.30.1 | new-version |
+| tnactgfds | 0.30.2 | new-version |
+| tnactgfds | 0.30.3 | new-version |
+| tnactgfds | 0.30.5 | new-version |
+| tnactgfds | 0.30.7 | new-version |
+| tnactgfds | 0.30.8 | new-version |
+| tnactgfds | 0.30.10 | new-version |
+| tnactgfds | 0.30.11 | new-version |
+| tnactgfds | 0.30.12 | new-version |
+| tnactgfds | 0.30.13 | new-version |
+| tnactgfds | 0.35.1 | new-version |
+| uq-global-ec-uikit | 0.9.9 | new-version |
+| uq-global-ec-uikit | 1.9.9 | new-version |
+| uq-global-ec-uikit | 2.9.9 | new-version |
+| uq-global-ec-uikit | 3.9.9 | new-version |
+| uq-global-ec-uikit | 4.9.9 | new-version |
+| uq-global-ec-uikit | 5.9.9 | new-version |
+| uq-global-ec-uikit | 6.9.9 | new-version |
+| uq-global-ec-uikit | 7.9.9 | new-version |
+| uq-global-ec-uikit | 8.9.9 | new-version |
+| uq-global-ec-uikit | 9.9.9 | new-version |
+| usage-tracker-janus | 1.6222.0 | new-version |
+| victim-package-b | 1.0.0 | new-version |
+| victim-package-c | 1.0.0 | new-version |
+| viktor-xml-parser | 1.0.0 | new-version |
+| viktorparserctf | 0.30.1 | new-version |
+| viktorparserctf | 0.30.2 | new-version |
+| viktorparserctf | 1.0.0 | new-version |
+| viktorparserctf2 | 0.30.1 | new-version |
+| viktorparserctf2 | 0.30.2 | new-version |
+| viktorparserctf4 | 0.30.1 | new-version |
+| viktorparserctf4 | 0.30.2 | new-version |
+| viktorparserctf5 | 0.30.1 | new-version |
+| viktorparserctf5 | 1.0.0 | new-version |
+| viktorparserctf6 | 0.30.1 | new-version |
+| viktorparserctf6 | 0.30.2 | new-version |
+| viktorparserctf7 | 1.0.0 | new-version |
+| viktorparserctf8 | 1.0.0 | new-version |
+| webmd-cookie | 66.6.6 | new-version |
+| webmd-cookie | 77.7.7 | new-version |
+| wikibuy-mobile-analytics | 2.0.0 | new-version |
+| wikibuy-mobile | 9.0.0 | new-version |
+| workingstealer | 0.30.2 | new-version |
+| x-clients-features | 1.0.0 | new-version |
+| x-clients-features | 8.2.31 | new-version |
+| zebracros-bahlil | 1.0.0 | new-version |
+
+
 ## 2026-11-20 05:34:47 — Added 1 new packages, updated 0 versions
 
 ### 🆕 New Packages (1)

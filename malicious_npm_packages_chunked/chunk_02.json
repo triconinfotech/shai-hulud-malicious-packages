@@ -5461,7 +5461,9 @@
     ]
   },
   "cursorparserfruit": {
-    "versions": []
+    "versions": [
+      "0.30.1"
+    ]
   },
   "curve-duck-possible": {
     "versions": []
@@ -5631,6 +5633,11 @@
   "dangxiade-liliang": {
     "versions": []
   },
+  "danzoo1-utilss": {
+    "versions": [
+      "1.2.3"
+    ]
+  },
   "danzxoffc74": {
     "versions": []
   },
@@ -5653,7 +5660,14 @@
     "versions": []
   },
   "darknet-dispatches-internal": {
-    "versions": []
+    "versions": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0",
+      "2.4.0",
+      "2.5.0"
+    ]
   },
   "dashan-shengjing": {
     "versions": []
@@ -8683,7 +8697,10 @@
     "versions": []
   },
   "dux-portal-privacy": {
-    "versions": []
+    "versions": [
+      "1.0.0",
+      "4.9.121"
+    ]
   },
   "dwaiter-company-web": {
     "versions": [
@@ -9393,7 +9410,9 @@
     "versions": []
   },
   "elastic-docs-v3-utilities": {
-    "versions": []
+    "versions": [
+      "999.0.0"
+    ]
   },
   "elderberry-november-romeo-ondsq": {
     "versions": []
@@ -11944,21 +11963,6 @@
     ]
   },
   "elf-stats-sugarplum-toolkit-176": {
-    "versions": [
-      "1.0.0"
-    ]
-  },
-  "elf-stats-sugarplum-wishlist-141": {
-    "versions": [
-      "1.0.0"
-    ]
-  },
-  "elf-stats-sugarplum-workshop-950": {
-    "versions": [
-      "1.0.0"
-    ]
-  },
-  "elf-stats-tinsel-candy-605": {
     "versions": [
       "1.0.0"
     ]
